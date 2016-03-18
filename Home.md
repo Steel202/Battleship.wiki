@@ -4,5 +4,6 @@
 + **Alex**
 + **James**
 + **Chloe**
++ **Andre**
 
 ## Game Overview:
