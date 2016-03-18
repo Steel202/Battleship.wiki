@@ -5,8 +5,7 @@
 + Battle Ship
 + Carrier
 + Patrol Boat
-
-+ Hit markers
+    + Hit markers
 + Miss markers
 
 ## Sounds
