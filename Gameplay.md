@@ -8,3 +8,4 @@ The first player to destroy every enemy ship is the winner!
 ### Rules
 + Players must place all the ships on the board before the game can begin.
 + Players must target a grid square that has not been targeted before.
++ 
