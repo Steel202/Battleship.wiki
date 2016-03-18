@@ -1,21 +1,19 @@
-this project will need the following assets:
+## Graphics:
 
-graphics:
++submarine
++cruiser
++battle ship
++carrier
++patrol boat
 
-submarine,
-cruiser,
-battle ship,
-carrier,
-patrol boat
++hit markers
++miss markers
 
-hit markers,
-miss markers
+## Sounds:
 
-sounds:
++fire sound
++miss sound
++hit sound
++button pressed sound (menus)
 
-fire sound,
-miss sound,
-hit sound,
-button pressed sound (menus)
-
-music?
++music?
