@@ -13,3 +13,5 @@ The menu is really very simple. The play button will let you start searching for
 The two grids represent the two territories of the players; yours is the one on the left. The pale blue squares represent misses while the red ones represent hits. Once a ship is entirely sunk, both players will be able to see the wreckage.
 
 At the bottom of the screen you can see which ships your opponent still has left. In this case it is all of them except the biggest.
+
+At the top of the screen to the right side, you can control the sound and quality of the game.
