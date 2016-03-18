@@ -4,6 +4,7 @@ This is an overview of what the UI of the game looks like and how to interact wi
 
 ## Menu
 ![Main menu](http://i.imgur.com/5CCITqn.png)
+
 The menu is really very simple. The play button will let you start searching for a game. The credits button will display a list of contributors, us, who are responsible to developing the game.
 
 ## In-game
