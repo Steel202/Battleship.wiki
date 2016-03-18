@@ -1,19 +1,19 @@
-## Graphics:
+## Graphics
 
-+ submarine
-+ cruiser
-+ battle ship
-+ carrier
-+ patrol boat
++ Submarine
++ Cruiser
++ Battle Ship
++ Carrier
++ Patrol Boat
 
-+ hit markers
-+ miss markers
++ Hit markers
++ Miss markers
 
-## Sounds:
+## Sounds
 
-+ fire sound
-+ miss sound
-+ hit sound
-+ button pressed sound (menus)
++ Fire sound
++ Miss sound
++ Hit sound
++ Button pressed sound (For menus)
 
 + music?
