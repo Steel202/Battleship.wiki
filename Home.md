@@ -1,1 +1,6 @@
-Welcome to the Battleship wiki!
+# Welcome to the Battleships wiki!
+
+## Team members: 
++ **Alex**
++ **James**
++ **Chloe**
