@@ -16,4 +16,4 @@
 + Miss sound
 + Hit sound
 + Button pressed sound (For menus)
-+ Music (optional)
++ _Music (Optional)_
