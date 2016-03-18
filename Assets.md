@@ -1,12 +1,14 @@
 ## Graphics
 
-+ Submarine
-+ Cruiser
-+ Battle Ship
-+ Carrier
-+ Patrol Boat
++ Ships
+    + Submarine
+    + Cruiser
+    + Battle Ship
+    + Carrier
+    + Patrol Boat
++ Other UI Elements
     + Hit markers
-+ Miss markers
+    + Miss markers
 
 ## Sounds
 
@@ -14,5 +16,4 @@
 + Miss sound
 + Hit sound
 + Button pressed sound (For menus)
-
-+ music?
++ Music (optional)
