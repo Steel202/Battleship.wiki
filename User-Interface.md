@@ -1,5 +1,5 @@
 # User Interface Guide
-This is an overview of what the UI of the game looks like and how to interact with it.
+This is an overview of what the UI of the game looks like and how users will be able to interact with it.
 
 
 ## Menu
