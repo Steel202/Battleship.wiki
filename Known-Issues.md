@@ -1,5 +1,5 @@
-placing ships doesn't work (places the ship 3 spaces below where you click)
-
-lag between last ship sunk and victory/loss screen
-
-win/loss screen not displaying correctly
+- Placing ships doesn't work (places the ship 3 spaces below where you click)
+- Lag between last ship sunk and victory/loss screen
+- Win/loss screen not displaying correctly
+- Cannot rotate the ships
+- The medium and hard difficulties are not implemented
